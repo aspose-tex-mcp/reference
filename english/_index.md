@@ -2,6 +2,8 @@
 title: Aspose.TeX Product Family
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: tex
 url: /
 keywords: "TeX, Aspose.TeX Features, documentation"
 description: "Aspose.TeX for .NET is a high-performance library for TeX files typesetting applications in .NET."
