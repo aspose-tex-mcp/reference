@@ -2,6 +2,10 @@
 title: Aspose.TeX Ürün Ailesi
 additionalTitle: Aspose API Referansları
 type: docs
+layout: family
+family: tex
+family_translated: [net]
+family_english: ["net/aspose.tex.commandline", "net/aspose.tex.commandline/base64exec", "net/aspose.tex.plugins"]
 url: /tr/
 keywords: "TeX, Aspose.TeX Features, documentation"
 description: "Aspose.TeX for .NET, .NET'te TeX dosya dizgi uygulamaları için yüksek performanslı bir kitaplıktır."

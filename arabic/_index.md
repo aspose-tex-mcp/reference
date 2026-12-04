@@ -2,6 +2,10 @@
 title: عائلة منتجات Aspose.TeX
 additionalTitle: مراجع Aspose API
 type: docs
+layout: family
+family: tex
+family_translated: [net]
+family_english: ["net/aspose.tex.commandline", "net/aspose.tex.commandline/base64exec", "net/aspose.tex.plugins"]
 url: /ar/
 keywords: "TeX, Aspose.TeX Features, documentation"
 description: "Aspose.TeX for .NET هي مكتبة عالية الأداء لتطبيقات تنضيد ملفات TeX في .NET."

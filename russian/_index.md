@@ -2,6 +2,10 @@
 title: Семейство продуктов Aspose.TeX
 additionalTitle: Ссылки на API Aspose
 type: docs
+layout: family
+family: tex
+family_translated: [net]
+family_english: ["net/aspose.tex.commandline", "net/aspose.tex.commandline/base64exec", "net/aspose.tex.plugins"]
 url: /ru/
 keywords: "TeX, Aspose.TeX Features, documentation"
 description: "Aspose.TeX для .NET — это высокопроизводительная библиотека для приложений для набора файлов TeX в .NET."

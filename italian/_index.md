@@ -2,6 +2,10 @@
 title: Famiglia di prodotti Aspose.TeX
 additionalTitle: Aspose i riferimenti dell'API
 type: docs
+layout: family
+family: tex
+family_translated: [net]
+family_english: ["net/aspose.tex.commandline", "net/aspose.tex.commandline/base64exec", "net/aspose.tex.plugins"]
 url: /it/
 keywords: "TeX, Aspose.TeX Features, documentation"
 description: "Aspose.TeX per .NET è una libreria ad alte prestazioni per applicazioni di composizione di file TeX in .NET."

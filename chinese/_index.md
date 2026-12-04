@@ -2,6 +2,10 @@
 title: Aspose.TeX 产品系列
 additionalTitle: Aspose API 参考
 type: docs
+layout: family
+family: tex
+family_translated: [net]
+family_english: ["net/aspose.tex.commandline", "net/aspose.tex.commandline/base64exec", "net/aspose.tex.plugins"]
 url: /zh/
 keywords: "TeX, Aspose.TeX Features, documentation"
 description: "Aspose.TeX for .NET 是 .NET 中用于 TeX 文件排版应用程序的高性能库。"
